@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp
+"tennis\startup_stm32f407xx.o"
+"tennis\main.o"
+"tennis\gpio.o"
+"tennis\can.o"
+"tennis\stm32f4xx_it.o"
+"tennis\stm32f4xx_hal_msp.o"
+"tennis\motor.o"
+"tennis\stm32f4xx_hal_can.o"
+"tennis\stm32f4xx_hal_rcc.o"
+"tennis\stm32f4xx_hal_rcc_ex.o"
+"tennis\stm32f4xx_hal_flash.o"
+"tennis\stm32f4xx_hal_flash_ex.o"
+"tennis\stm32f4xx_hal_flash_ramfunc.o"
+"tennis\stm32f4xx_hal_gpio.o"
+"tennis\stm32f4xx_hal_dma_ex.o"
+"tennis\stm32f4xx_hal_dma.o"
+"tennis\stm32f4xx_hal_pwr.o"
+"tennis\stm32f4xx_hal_pwr_ex.o"
+"tennis\stm32f4xx_hal_cortex.o"
+"tennis\stm32f4xx_hal.o"
+"tennis\stm32f4xx_hal_exti.o"
+"tennis\system_stm32f4xx.o"
+--strict --scatter "tennis\tennis.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "tennis.map" -o tennis\tennis.axf

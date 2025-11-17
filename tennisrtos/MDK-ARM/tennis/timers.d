@@ -1,0 +1,15 @@
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/timers.c
+tennis\timers.o: D:\STM32\ARM\ARMCC\Bin\..\include\stdlib.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+tennis\timers.o: D:\STM32\ARM\ARMCC\Bin\..\include\stddef.h
+tennis\timers.o: D:\STM32\ARM\ARMCC\Bin\..\include\stdint.h
+tennis\timers.o: ../Core/Inc/FreeRTOSConfig.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+tennis\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h

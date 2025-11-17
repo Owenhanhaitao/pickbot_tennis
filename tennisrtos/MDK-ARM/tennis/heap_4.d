@@ -1,0 +1,13 @@
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+tennis\heap_4.o: D:\STM32\ARM\ARMCC\Bin\..\include\stdlib.h
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+tennis\heap_4.o: D:\STM32\ARM\ARMCC\Bin\..\include\stddef.h
+tennis\heap_4.o: D:\STM32\ARM\ARMCC\Bin\..\include\stdint.h
+tennis\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+tennis\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

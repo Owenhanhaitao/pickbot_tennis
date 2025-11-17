@@ -1,0 +1,14 @@
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+tennis\croutine.o: D:\STM32\ARM\ARMCC\Bin\..\include\stddef.h
+tennis\croutine.o: D:\STM32\ARM\ARMCC\Bin\..\include\stdint.h
+tennis\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+tennis\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

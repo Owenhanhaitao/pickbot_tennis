@@ -1,0 +1,15 @@
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+tennis\queue.o: D:\STM32\ARM\ARMCC\Bin\..\include\stdlib.h
+tennis\queue.o: D:\STM32\ARM\ARMCC\Bin\..\include\string.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+tennis\queue.o: D:\STM32\ARM\ARMCC\Bin\..\include\stddef.h
+tennis\queue.o: D:\STM32\ARM\ARMCC\Bin\..\include\stdint.h
+tennis\queue.o: ../Core/Inc/FreeRTOSConfig.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+tennis\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

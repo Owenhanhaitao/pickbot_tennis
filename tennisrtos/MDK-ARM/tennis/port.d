@@ -1,0 +1,12 @@
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+tennis\port.o: D:\STM32\ARM\ARMCC\Bin\..\include\stddef.h
+tennis\port.o: D:\STM32\ARM\ARMCC\Bin\..\include\stdint.h
+tennis\port.o: ../Core/Inc/FreeRTOSConfig.h
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+tennis\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
